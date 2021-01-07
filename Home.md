@@ -1,0 +1,10 @@
+### Welcome to the example_wiki wiki!
+
+This project is interested in helping to build an IoT system of sensors that collect data on how small groups of people interact in collaborative tasks. These tasks include learning, organizational activities, and engineering tasks (physical computing). The IoT system is comprised of camera sensors, audio microphone arrays, and biometric signals (EEG, HRV, and EDA) that connect to small single-board computers that process data on edge and stream the meta-data to the IoT cloud. The project aims to help support how people collaborate by providing feedback on physical interactions, voice diarization (amount of talking for each person), physiological feedback, and affective measures (emotional qualities of face and voice).
+The project is looking for help in development in camera vision systems that run on Nvidia Jetson Nano boards that can identify people and track the distance, gaze, and interactions between people using timeflux, openCV, YOLO, and tools like AlwaysAI. For the audio sensors, we are investigating different microphone arrays (several microphones) to determine the amount of talking, the quality of the voice, identification of keywords. For the physiological sensors, we are developing a base-station device that can collect multiple streams of data for the group with Raspberry-Pi and Nvidia Jetson Nano boards.
+
+The project is part of ongoing research at the IoTaP lab, and equipment and support will be provided, plus opportunities to work in the lab, pending the current situation. Additionally, you will work with PhDs, master students, and interaction design students.
+We are looking for TWO teams of up to 4 students.
+
+**Skills**: We are looking for team members that have skills in Python and interested in IoT, Edge Computing, and physical computing. A plus would be some machine learning experience and C++, Java, Arduino, and JavaScript. An interest in data science and visualization welcome as well.
+Programs IS, Sys, App, IA, and interested other programs
